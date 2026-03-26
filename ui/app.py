@@ -18,6 +18,8 @@ from agents.analysis_agent import run_analysis_agent
 from agents.planning_agent import run_planning_agent
 
 
+import utils.transport
+import utils.session
 # ─────────────────────────────────────────────────────────────────────────────
 # SECTION 1 — Pipeline Runner
 # ─────────────────────────────────────────────────────────────────────────────

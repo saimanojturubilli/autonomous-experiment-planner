@@ -12,5 +12,7 @@
 
 from ui.app import launch_app
 
+import utils.transport
+import utils.session
 if __name__ == "__main__":
     launch_app()
